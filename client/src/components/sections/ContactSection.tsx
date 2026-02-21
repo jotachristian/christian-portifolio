@@ -10,10 +10,10 @@ export default function ContactSection() {
   });
 
   const socialLinks = [
-    { icon: Github, label: 'GitHub', url: '#', color: 'hover:text-foreground' },
-    { icon: Linkedin, label: 'LinkedIn', url: '#', color: 'hover:text-primary' },
-    { icon: Mail, label: 'Email', url: 'mailto:contato@example.com', color: 'hover:text-primary' },
-    { icon: Twitter, label: 'Twitter', url: '#', color: 'hover:text-primary' },
+    { icon: Github, label: 'GitHub', url: 'https://github.com/jotachristian', color: 'hover:text-foreground' },
+    { icon: Linkedin, label: 'LinkedIn', url: 'https://www.linkedin.com/in/jo%C3%A3o-christian-8565521a9/', color: 'hover:text-primary' },
+    { icon: Mail, label: 'Email', url: 'mailto:joaochristiandev@gmail.com', color: 'hover:text-primary' },
+    { image: "images/whatsapp-white.svg", label: 'Whatsapp', url: 'https://wa.me/5586995148671' },
   ];
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -114,13 +114,13 @@ export default function ContactSection() {
               <div className="space-y-4">
                 <div>
                   <p className="text-foreground/60 text-sm mb-1">Email</p>
-                  <a href="mailto:contato@example.com" className="text-primary hover:text-primary/80 transition-colors">
-                    contato@example.com
+                  <a href="mailto:joaochristiandev@gmail.com" className="text-primary hover:text-primary/80 transition-colors">
+                    joaochristiandev@gmail.com
                   </a>
                 </div>
                 <div>
                   <p className="text-foreground/60 text-sm mb-1">Disponibilidade</p>
-                  <p className="text-foreground">Disponível para projetos freelance e oportunidades</p>
+                  <p className="text-foreground">Disponível para projetos freelancer e oportunidades</p>
                 </div>
               </div>
             </div>
@@ -139,10 +139,18 @@ export default function ContactSection() {
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`text-foreground/60 transition-colors ${link.color}`}
+                      className="text-foreground/60 transition-colors hover:opacity-80"
                       title={link.label}
                     >
-                      <Icon size={28} />
+                      {link.icon ? (
+                        <link.icon size={28} />
+                      ) : (
+                        <img
+                          src={link.image}
+                          alt={link.label}
+                          className="w-7 h-7"
+                        />
+                      )}
                     </a>
                   );
                 })}

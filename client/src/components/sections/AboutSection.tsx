@@ -41,7 +41,7 @@ export default function AboutSection() {
           <div>
             <p className="text-lg text-foreground/80 mb-6 leading-relaxed">
               Sou o Christian, tenho 22 anos e sou um desenvolvedor front-end apaixonado por criar experiências digitais
-              memoráveis. Com mais de 5 anos de experiência, especializei-me em construir
+              memoráveis. Com mais de 2 anos de experiência, especializei-me em construir
               interfaces modernas, responsivas e acessíveis usando as tecnologias mais
               recentes.
             </p>
